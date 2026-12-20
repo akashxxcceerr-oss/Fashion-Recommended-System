@@ -9,3 +9,7 @@ __pycache__/
 embedding.pkl
 filenames.pkl
 images/
+
+styles/
+images.csv
+styles.csv
